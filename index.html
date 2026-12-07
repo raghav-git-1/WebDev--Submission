@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily News</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Daily News</h1>
+        <p>Your Daily Dose of Information</p>
+    </header>
+
+    <nav>
+        <a href="#" onclick="filterNews('All')">Home</a>
+        <a href="#" onclick="filterNews('World')">World</a>
+        <a href="#" onclick="filterNews('Technology')">Technology</a>
+        <a href="#" onclick="filterNews('Sports')">Sports</a>
+        <a href="#" onclick="filterNews('Business')">Business</a>
+    </nav>
+
+    <main>
+        <h2>Latest News</h2>
+
+        <div id="news-container">
+
+            <div class="news-card" data-category="Technology">
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600" alt="Technology">
+                <h3>Technology Is Changing the World</h3>
+                <p>New innovations are transforming our daily lives.</p>
+                <span>Technology</span>
+            </div>
+
+            <div class="news-card" data-category="Sports">
+                <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=600" alt="Sports">
+                <h3>Sports Events Around the World</h3>
+                <p>Exciting competitions are attracting millions of fans.</p>
+                <span>Sports</span>
+            </div>
+
+            <div class="news-card" data-category="Business">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600" alt="Business">
+                <h3>Business and Economy Updates</h3>
+                <p>Markets continue to evolve with new opportunities.</p>
+                <span>Business</span>
+            </div>
+
+            <div class="news-card" data-category="World">
+                <img src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=600" alt="World">
+                <h3>Important World News</h3>
+                <p>Stay informed about events happening worldwide.</p>
+                <span>World</span>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Daily News. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
